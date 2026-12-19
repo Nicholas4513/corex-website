@@ -37,7 +37,7 @@
     .header-inner {
       max-width: 1180px;
       margin: 0 auto;
-      padding: 20px 24px;
+      padding: 16px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -47,7 +47,7 @@
     .logo {
       display: flex;
       align-items: center;
-      width: clamp(205px, 21vw, 258px);
+      width: clamp(239px, 25vw, 304px);
       min-height: 44px;
     }
 
@@ -304,14 +304,14 @@
     }
 
     @media (max-width: 540px) {
-      .header-inner { padding: 10px 16px; gap: 12px; }
-      .logo { width: 178px; min-width: 0; }
-      nav { gap: 5px; }
+      .header-inner { padding: 10px 12px; gap: 10px; }
+      .logo { width: 212px; min-width: 0; }
+      nav { gap: 2px; }
       .header-btn { padding-inline: 8px; font-size: 13px; }
       .header-btn.create { padding-inline: 12px; }
     }
 
-    @media (max-width: 359px) {
+    @media (max-width: 379px) {
       .header-inner { flex-direction: column; gap: 2px; }
     }
   </style>
@@ -320,10 +320,10 @@
   <header>
     <div class="header-inner">
       <a class="logo" href="/" aria-label="Ardalus Systems home">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="27 12 426 75" width="426" height="75" fill="#fff" role="img" aria-label="Ardalus">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="27 12 445 75" width="445" height="75" fill="#fff" role="img" aria-label="Ardalus">
           <path fill-rule="evenodd" d="
             M40 15.85 H82.18345 L100.18345 33.85 H109.941278
-            A23.15 23.15 0 0 1 150.091124 47.85 H193 a1.65 1.65 0 0 1 0 3.3 H150.091124
+            A23.15 23.15 0 0 1 150.091124 47.85 H181 a1.65 1.65 0 0 1 0 3.3 H150.091124
             A23.15 23.15 0 0 1 109.941278 65.15 H100.18345 L82.18345 83.15 H40 V79.85 H80.81655 L98.81655 61.85 H107.419397
             A23.15 23.15 0 0 1 105.735005 58.65 H88.18345 L77.68345 69.15 H33 V65.85 H76.31655 L86.81655 55.35 H104.601339
             A23.15 23.15 0 0 1 103.908876 51.15 H41 V47.85 H103.908876
@@ -337,15 +337,7 @@
           <circle cx="41" cy="49.5" r="4.9"/>
           <circle cx="33" cy="67.5" r="4.9"/>
           <circle cx="40" cy="81.5" r="4.9"/>
-          <g fill-rule="evenodd">
-            <path d="M200.5 72.5 222 26.5H229.5L251 72.5H243.8L239 62H212.2L207.5 72.5ZM214.8 56.4H236.5L225.7 33Z"/>
-            <path d="M255 72.5V52Q255 40.2 267.3 40.2H277V45.7H267.8Q261.1 45.7 261.1 52.7V72.5Z"/>
-            <path d="M310.8 26.5H317V72.5H294Q279.3 72.5 279.3 56.4T294 40.2H310.8ZM310.8 45.7H294.7Q285.5 45.7 285.5 56.4T294.7 67H310.8Z"/>
-            <path d="M326 40.2H347Q358 40.2 358 50.8V72.5H334Q323.5 72.5 323.5 62.7T334 52.9H351.9V51.4Q351.9 45.7 346 45.7H326ZM351.9 58H334.7Q329.6 58 329.6 62.6T334.7 67.2H351.9Z"/>
-            <path d="M365.6 26.5H371.8V72.5H365.6Z M380 40.2H386.2V60.1Q386.2 67 393.2 67H408.2V40.2H414.4V72.5H392.5Q380 72.5 380 60.5Z"/>
-            <path d="M450 40.2V45.6H431.8Q427 45.6 427 49.6T431.8 53.6H441.6Q452 53.6 452 63T441.6 72.5H421.4V67.1H441.2Q446 67.1 446 63T441.2 58.9H431.3Q421 58.9 421 49.5T431.3 40.2Z"/>
-          </g>
-        </svg>
+          <g transform="translate(195 49.5) scale(1.055) translate(-200.5 -49.5)" fill-rule="evenodd" stroke="white" stroke-width="0.32" stroke-linejoin="round"><path transform="translate(0.0 0)" d="M200.5 72.5 222 26.5H229.5L251 72.5H243.8L239 62H212.2L207.5 72.5ZM214.8 56.4H236.5L225.7 33Z"/><path transform="translate(1.65 0)" d="M255 72.5V52Q255 40.2 267.3 40.2H277V45.7H267.8Q261.1 45.7 261.1 52.7V72.5Z"/><path transform="translate(3.3 0)" d="M310.8 26.5H317V72.5H294Q279.3 72.5 279.3 56.4T294 40.2H310.8ZM310.8 45.7H294.7Q285.5 45.7 285.5 56.4T294.7 67H310.8Z"/><path transform="translate(4.949999999999999 0)" d="M326 40.2H347Q358 40.2 358 50.8V72.5H334Q323.5 72.5 323.5 62.7T334 52.9H351.9V51.4Q351.9 45.7 346 45.7H326ZM351.9 58H334.7Q329.6 58 329.6 62.6T334.7 67.2H351.9Z"/><path transform="translate(6.6 0)" d="M365.6 26.5H371.8V72.5H365.6Z"/><path transform="translate(8.25 0)" d="M380 40.2H386.2V60.1Q386.2 67 393.2 67H408.2V40.2H414.4V72.5H392.5Q380 72.5 380 60.5Z"/><path transform="translate(9.899999999999999 0)" d="M450 40.2V45.6H431.8Q427 45.6 427 49.6T431.8 53.6H441.6Q452 53.6 452 63T441.6 72.5H421.4V67.1H441.2Q446 67.1 446 63T441.2 58.9H431.3Q421 58.9 421 49.5T431.3 40.2Z"/></g></svg>
       </a>
       <nav aria-label="Main navigation">
         <a class="header-btn login" href="https://cloud.ardalus.ca/login">Login</a>
