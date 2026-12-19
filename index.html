@@ -351,16 +351,18 @@
       .mini-grid { grid-template-columns: 1fr; }
     }
 
+    .short-label { display: none; }
     @media (max-width: 540px) {
-      .header-inner { padding: 10px 12px; gap: 10px; }
-      .logo { width: 212px; min-width: 0; }
-      nav { gap: 2px; }
-      .header-btn { padding-inline: 8px; font-size: 13px; }
-      .header-btn.create { padding-inline: 12px; }
+      .header-inner { padding: 12px 16px; gap: 14px; }
+      .logo { width: 220px; min-width: 0; }
+      nav { gap: 6px; }
+      .header-btn { padding-inline: 6px; font-size: 13px; }
+      .header-btn.create { padding-inline: 13px; }
     }
-
-    @media (max-width: 379px) {
-      .header-inner { flex-direction: column; gap: 2px; }
+    @media (max-width: 369px) {
+      .long-label { display: none; }
+      .short-label { display: inline; }
+      .header-inner { padding-inline: 12px; gap: 10px; }
     }
   </style>
 </head>
@@ -389,7 +391,7 @@
       </a>
       <nav aria-label="Main navigation">
         <a class="header-btn login" href="https://cloud.ardalus.ca/login">Login</a>
-        <a class="header-btn create" href="https://cloud.ardalus.ca/register">Create Account</a>
+        <a class="header-btn create" href="https://cloud.ardalus.ca/register"><span class="long-label">Create Account</span><span class="short-label">Sign up</span></a>
       </nav>
     </div>
   </header>
